@@ -1,0 +1,8 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #1: NVIDIA - NVIDIA GeForce GTX 1650
+SW_CHECK engine=4.7.2-stable (official) device=NVIDIA GeForce GTX 1650 driver=vulkan renderer=forward_plus physics_setting=Jolt Physics
+SW_CHECK panel_m=(0.6, 0.6, 0.18) materials=1
+SW_CHECK vfov=12.0 width_at_1080=8.81
+SW_CHECK vfov=4.0 width_at_1080=26.51
+SW_CHECK vfov=1.6 width_at_1080=66.3
+SW_CHECK PASS=true

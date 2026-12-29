@@ -1,0 +1,10 @@
+game/.godot/
+art/source/
+*.blend1
+__pycache__/
+dist/
+*.log
+bench/probe/.godot/
+packages/
+recordings/.crosswind.*/
+recordings/.daylight.*/

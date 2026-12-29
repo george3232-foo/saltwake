@@ -1,0 +1,292 @@
+{
+  "project": "Saltwake",
+  "mission": "The Vesper Cut",
+  "revision": 1,
+  "status": "planning targets; no runtime build",
+  "map": {
+    "widthM": 960,
+    "depthM": 720,
+    "coordinateOrder": [
+      "east",
+      "south",
+      "height"
+    ],
+    "note": "Metres from north-west. Waypoints include height. Road represents a flat schematic at zero height. Engine world: x=east-480, y=height, z=south-360.",
+    "posts": {
+      "S": [
+        188,
+        632,
+        39
+      ],
+      "A": [
+        230,
+        580,
+        44
+      ],
+      "B": [
+        318,
+        580,
+        42
+      ],
+      "C": [
+        363,
+        628,
+        38
+      ]
+    },
+    "roadES": [
+      [
+        32,
+        250
+      ],
+      [
+        152,
+        235
+      ],
+      [
+        320,
+        262
+      ],
+      [
+        488,
+        227
+      ],
+      [
+        638,
+        302
+      ],
+      [
+        790,
+        270
+      ],
+      [
+        936,
+        200
+      ]
+    ],
+    "fin": {
+      "east": [
+        335,
+        394
+      ],
+      "south": [
+        464,
+        472
+      ],
+      "topM": 36
+    },
+    "fringeRadiusM": 3000,
+    "tileM": 60
+  },
+  "timing": {
+    "tickHz": 60,
+    "start": "interact at A",
+    "uplinkExclusiveTick": 11160,
+    "sendExclusiveTick": 12600,
+    "sendHoldTicks": 120,
+    "radioRadiusM": 2,
+    "scheduleSecNode": [
+      [
+        0,
+        1
+      ],
+      [
+        22,
+        2
+      ],
+      [
+        62,
+        2
+      ],
+      [
+        106,
+        4
+      ],
+      [
+        146,
+        4
+      ],
+      [
+        186,
+        6
+      ]
+    ],
+    "holdGrace": "No bonus after second relay; same absolute clock. Expiry first, then damage/death, accepted hits, send and win."
+  },
+  "convoy": {
+    "slotOffsetsM": [
+      0,
+      30,
+      60,
+      90
+    ],
+    "variants": [
+      [
+        "escort",
+        "R1",
+        "decoy",
+        "R2"
+      ],
+      [
+        "escort",
+        "decoy",
+        "R1",
+        "R2"
+      ]
+    ],
+    "occupants": {
+      "escort": 2,
+      "R1": 3,
+      "decoy": 2,
+      "R2": 3
+    },
+    "bodyLWHM": [
+      4.8,
+      1.9,
+      1.95
+    ],
+    "relay": {
+      "openTicks": 180,
+      "periodTicks": 480,
+      "phaseDelayTicks": {
+        "R1": 0,
+        "R2": 240
+      },
+      "coreWidthM": 0.6,
+      "coreHits": 1,
+      "panelWidthM": 1.2,
+      "panelHits": 2,
+      "deployTick": {
+        "R1": 0,
+        "R2": 3720
+      }
+    }
+  },
+  "actor": {
+    "heightM": 1.78,
+    "health": 100,
+    "damage": 20,
+    "graceTicks": 120,
+    "telegraphTicks": 72,
+    "moveMps": {
+      "crouch": 1.35,
+      "walk": 2.1,
+      "sprint": 6.2
+    },
+    "radiusM": 0.34,
+    "standM": 1.82,
+    "crouchM": 1.23,
+    "maxStepM": 0.31,
+    "maxSlopeDeg": 38,
+    "magazine": 3,
+    "reserve": 15,
+    "reloadTicks": 144,
+    "cycleTicks": 57,
+    "cacheHoldTicks": 180
+  },
+  "lens": {
+    "vfovDeg": {
+      "run": 52,
+      "scan": 12,
+      "track": 4,
+      "inspect": 1.6
+    },
+    "cameraRightM": 0.57,
+    "armM": 4.1,
+    "lensHeightM": 1.9,
+    "pitchDownDeg": 4,
+    "aimMs": [
+      0,
+      180,
+      380,
+      520
+    ],
+    "scopeClipM": [
+      0.25,
+      3200
+    ],
+    "sweepM": 0.18
+  },
+  "light": {
+    "sunAzimuthDeg": 248,
+    "sunElevationDeg": 17,
+    "keySkyRatio": 4,
+    "exposure": 1
+  },
+  "budgets": {
+    "GTX1650": {
+      "width": 1920,
+      "height": 1080,
+      "medianFps": 60,
+      "p95Ms": 20,
+      "p99Ms": 33.4,
+      "maxDraws": 1100,
+      "maxSubmittedPrimitives": 2400000,
+      "targetGpuMiB": 2560,
+      "rssGiB": 2.5
+    },
+    "coldLoadSec": 12,
+    "releaseGiB": 1.2,
+    "maxVoices": 24,
+    "rigidDebris": 12
+  },
+  "phases": [
+    {
+      "id": "G0",
+      "label": "Feasibility",
+      "days": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "G1",
+      "label": "One playable crossing",
+      "days": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "G2",
+      "label": "Complete greybox",
+      "days": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "G3",
+      "label": "Production art",
+      "days": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "G4",
+      "label": "Feedback & access",
+      "days": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "G5",
+      "label": "Verification & release",
+      "days": [
+        3,
+        5
+      ]
+    }
+  ],
+  "engine": {
+    "authoring": "Blender 5.3.1",
+    "runtime": "Godot 4.7.2 stable",
+    "language": "typed GDScript",
+    "renderer": "Forward+",
+    "driver": "Vulkan",
+    "physics": "Jolt Physics",
+    "target": "native Linux x86_64 on GTX 1650"
+  }
+}

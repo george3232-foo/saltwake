@@ -1,0 +1,23 @@
+SALTWAKE  /  THE VESPER CUT     ·     Blender 5.3.1   /   Godot 4.7.2   /   Linux x86_64
+Original terrain, vehicles, effects and sound. Camera study inspired by @Leo_Elory via @threejs.
+Locomotion adapted from Louis Riglet et al. (2024), CC0  ·  doi.org/10.6084/m9.figshare.25592865.v1
+Soldier Full Tactical Gear (LowPolyGameReady) · DanlyVostok · https://sketchfab.com/models/850593a8c7114c188395ba1849a66eb9
+FN Ballista Sniper Rifle · Yevhen Avramenko · https://sketchfab.com/models/49aa8bfa6efb4f0798708540cd4c9f4a
+Both adapted: rig, mesh, texture and material changes · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Geology, sky and surface textures: Poly Haven, CC0 1.0  ·  https://polyhaven.com/license
+https://polyhaven.com/a/sandy_gravel_02   ·   Dario Barresi
+https://polyhaven.com/a/dry_ground_rocks   ·   Rob Tuytel
+https://polyhaven.com/a/sand_03   ·   Charlotte Baglioni
+https://polyhaven.com/a/denim_fabric   ·   Rob Tuytel
+https://polyhaven.com/a/rusty_metal_02   ·   Rob Tuytel
+https://polyhaven.com/a/rock_face_02   ·   Dario Barresi & Rico Cilliers
+https://polyhaven.com/a/namaqualand_boulder_04   ·   Jenelle van Heerden
+https://polyhaven.com/a/namaqualand_boulders_01   ·   Greg Zaal & Jenelle van Heerden
+https://polyhaven.com/a/citrus_orchard_puresky   ·   Dimitrios Savva & Jarod Guest
+https://polyhaven.com/a/wild_rooibos_bush   ·   James Ray Cock & Jenelle van Heerden
+https://polyhaven.com/a/grass_bermuda_01   ·   Rico Cilliers
+https://polyhaven.com/a/aerial_rocks_04   ·   Rob Tuytel
+https://polyhaven.com/a/cliff_side   ·   James Ray Cock, Jenelle van Heerden & Dario Barresi
+Adaptations include decimation, material changes and colour grading. No reference video or music is included.
+Barlow Condensed: Barlow Project Authors. IBM Plex Sans: IBM Corp. Both fonts use SIL OFL 1.1.
+Godot Engine contributors, MIT licence  ·  https://godotengine.org/license   ·   Licence texts accompany the game.

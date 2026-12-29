@@ -1,0 +1,240 @@
+[
+  {
+    "asset": "sandy_gravel_02",
+    "file": "game/world/sandy_gravel_02.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandy_gravel_02/sandy_gravel_02_diff_2k.jpg",
+    "bytes": 4097984,
+    "sha256": "db0d563089e4a4e2f6da0172297168718c9bd4413ff7912f0180bfda33b8c2b3"
+  },
+  {
+    "asset": "sandy_gravel_02",
+    "file": "game/world/sandy_gravel_02_n.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandy_gravel_02/sandy_gravel_02_nor_gl_2k.jpg",
+    "bytes": 5311499,
+    "sha256": "ad1e336887cb37b7d3dd1ce4719ab393425fa715dffaffe01381d97d207d2248"
+  },
+  {
+    "asset": "dry_ground_rocks",
+    "file": "game/world/dry_ground_rocks.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_ground_rocks/dry_ground_rocks_diff_2k.jpg",
+    "bytes": 3428360,
+    "sha256": "ebfb8b98b48a4fcafac354d1e206944824c549e93ea6d977f69664f0dc3dbb6a"
+  },
+  {
+    "asset": "dry_ground_rocks",
+    "file": "game/world/dry_ground_rocks_n.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_ground_rocks/dry_ground_rocks_nor_gl_2k.jpg",
+    "bytes": 5336020,
+    "sha256": "6e4d9e19c8fb010aaebf7b95105d8b501c08590a0e03e0dbcc8cf98886edae4e"
+  },
+  {
+    "asset": "sand_03",
+    "file": "game/world/sand_03.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_03/sand_03_diff_1k.jpg",
+    "bytes": 703132,
+    "sha256": "e72144f9d7b81bdb7bbdb34222b53431738dcef79346dd89412d2abd541e4d30"
+  },
+  {
+    "asset": "sand_03",
+    "file": "game/world/sand_03_n.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_03/sand_03_nor_gl_1k.jpg",
+    "bytes": 884706,
+    "sha256": "1bde5f49ea78f94bcad73592696bf3949711c4ac197133b710c0c8521b6e996b"
+  },
+  {
+    "asset": "denim_fabric",
+    "file": "game/world/denim_fabric.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_diff_1k.jpg",
+    "bytes": 886486,
+    "sha256": "d6d0254e2c90768482b0be8cfdc16e18117acc92bad00d406fd4b9be24facdec"
+  },
+  {
+    "asset": "rusty_metal_02",
+    "file": "game/world/rusty_metal_02.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_diff_1k.jpg",
+    "bytes": 564932,
+    "sha256": "adaf094391518b6afe787a123942110aa88ef521c844f970b124420f5ed5d3d9"
+  },
+  {
+    "asset": "rock_face_02",
+    "file": "art/source/rock_face_02/rock.gltf",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_face_02/rock_face_02_1k.gltf",
+    "bytes": 2794,
+    "sha256": "ebeab82d463c89eb5f894b85807da111280a73b552d694257118f3f2d47bf760"
+  },
+  {
+    "asset": "rock_face_02",
+    "file": "art/source/rock_face_02/textures/rock_face_02_nor_gl_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_02/rock_face_02_nor_gl_1k.jpg",
+    "bytes": 1082942,
+    "sha256": "a9dc200810f5488395fdc928b5a9441c007c33047d0375d946f33dcd2ff1c853"
+  },
+  {
+    "asset": "rock_face_02",
+    "file": "art/source/rock_face_02/textures/rock_face_02_arm_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_02/rock_face_02_arm_1k.jpg",
+    "bytes": 820389,
+    "sha256": "0f3f64b9f56e3c5cecbb99e45d8fa0d4cbf025d4455439d1c5f6672a408365ee"
+  },
+  {
+    "asset": "rock_face_02",
+    "file": "art/source/rock_face_02/rock_face_02.bin",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_face_02/rock_face_02.bin",
+    "bytes": 702068,
+    "sha256": "cfa3dea8f0f91525b5dfe93d889acacf961d20f7174aae100eae2c6e101edf31"
+  },
+  {
+    "asset": "rock_face_02",
+    "file": "art/source/rock_face_02/textures/rock_face_02_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_02/rock_face_02_diff_1k.jpg",
+    "bytes": 920193,
+    "sha256": "d777f2c9b598773c2143751c34913cf5eef0ae392af31fb73c28b98afab6fb7b"
+  },
+  {
+    "asset": "namaqualand_boulder_04",
+    "file": "art/source/namaqualand_boulder_04/rock.gltf",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/namaqualand_boulder_04/namaqualand_boulder_04_1k.gltf",
+    "bytes": 2818,
+    "sha256": "04c858a3bdb22873efa988633e0c0d9d1468055f34c94d47742f75165a192078"
+  },
+  {
+    "asset": "namaqualand_boulder_04",
+    "file": "art/source/namaqualand_boulder_04/textures/namaqualand_boulder_04_arm_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/namaqualand_boulder_04/namaqualand_boulder_04_arm_1k.jpg",
+    "bytes": 600523,
+    "sha256": "b9556284b65a603cee0c282f1a13f1642ac64cd586db14caa065e7322ec95db2"
+  },
+  {
+    "asset": "namaqualand_boulder_04",
+    "file": "art/source/namaqualand_boulder_04/textures/namaqualand_boulder_04_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/namaqualand_boulder_04/namaqualand_boulder_04_diff_1k.jpg",
+    "bytes": 886013,
+    "sha256": "1673e031ebcf5015206fec10bec676e55b049705b01fcef6bb2b2fb79e8de54c"
+  },
+  {
+    "asset": "namaqualand_boulder_04",
+    "file": "art/source/namaqualand_boulder_04/textures/namaqualand_boulder_04_nor_gl_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/namaqualand_boulder_04/namaqualand_boulder_04_nor_gl_1k.jpg",
+    "bytes": 906782,
+    "sha256": "a7042070d6e369c80d818b7e787b977bf84c1f78b0c83e3ecf690ac2fa17d291"
+  },
+  {
+    "asset": "namaqualand_boulder_04",
+    "file": "art/source/namaqualand_boulder_04/namaqualand_boulder_04.bin",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_boulder_04/namaqualand_boulder_04.bin",
+    "bytes": 1319676,
+    "sha256": "99ba28ddc8da9ba24e1a419e69ed05f14c4b483bf06268a8a77495545985318a"
+  },
+  {
+    "asset": "namaqualand_boulders_01",
+    "file": "art/source/namaqualand_boulders_01/rock.gltf",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/namaqualand_boulders_01/namaqualand_boulders_01_1k.gltf",
+    "bytes": 4427,
+    "sha256": "993be7eab67d98741968d0fa74e32792f6f53437f86c1fba4563c5acce30d94f"
+  },
+  {
+    "asset": "namaqualand_boulders_01",
+    "file": "art/source/namaqualand_boulders_01/textures/namaqualand_boulders_01_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/namaqualand_boulders_01/namaqualand_boulders_01_diff_1k.jpg",
+    "bytes": 830079,
+    "sha256": "f3ef4909f97b7087e9b01a655c8c8fe2bd2e820d9fcdcce90958c339f834067d"
+  },
+  {
+    "asset": "namaqualand_boulders_01",
+    "file": "art/source/namaqualand_boulders_01/textures/namaqualand_boulders_01_nor_gl_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/namaqualand_boulders_01/namaqualand_boulders_01_nor_gl_1k.jpg",
+    "bytes": 1159170,
+    "sha256": "bb823e2439fd6e4679c63defa7edfb40a942bba4d7db1fa1bdbbc5a5e8792179"
+  },
+  {
+    "asset": "namaqualand_boulders_01",
+    "file": "art/source/namaqualand_boulders_01/namaqualand_boulders_01.bin",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_boulders_01/namaqualand_boulders_01.bin",
+    "bytes": 927724,
+    "sha256": "0c37e75570ec72a1e8b76fdfc1fa7d5ae62cc4ff1363f244fe06892d12618b78"
+  },
+  {
+    "asset": "namaqualand_boulders_01",
+    "file": "art/source/namaqualand_boulders_01/textures/namaqualand_boulders_01_arm_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/namaqualand_boulders_01/namaqualand_boulders_01_arm_1k.jpg",
+    "bytes": 719208,
+    "sha256": "fc030df70560322257f8234c9ee47cf470020de004104da3a43ecafe65dd6568"
+  },
+  {
+    "asset": "citrus_orchard_puresky",
+    "file": "art/source/citrus_orchard_puresky.hdr",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/citrus_orchard_puresky_4k.hdr",
+    "bytes": 18459533,
+    "sha256": "633637d9b6517c6f47eaca1a3b03bc2e958a984cc6cd0044f58336a741ee48b6"
+  },
+  {
+    "asset": "wild_rooibos_bush",
+    "file": "art/source/wild_rooibos_bush/alpha.png",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/wild_rooibos_bush/wild_rooibos_bush_alpha_1k.png",
+    "bytes": 90888,
+    "sha256": "6a9fcd7a62aab1366b0ae50273c4a638591e932049a647ccadce6687ce657b72"
+  },
+  {
+    "asset": "wild_rooibos_bush",
+    "file": "art/source/wild_rooibos_bush/wild_rooibos_bush.bin",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wild_rooibos_bush/wild_rooibos_bush.bin",
+    "bytes": 1236928,
+    "sha256": "7a3471b4d110fe9927f4a200191eae86fa3c0a08f8e8e797d22e94a1703322e1"
+  },
+  {
+    "asset": "wild_rooibos_bush",
+    "file": "art/source/wild_rooibos_bush/wild_rooibos_bush.gltf",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wild_rooibos_bush/wild_rooibos_bush_1k.gltf",
+    "bytes": 23122,
+    "sha256": "7f3fb17e4606e33d0bc4239c4901c9610b4bd17fe26b6780ba11ab4493f25d29"
+  },
+  {
+    "asset": "wild_rooibos_bush",
+    "file": "art/source/wild_rooibos_bush/textures/wild_rooibos_bush_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wild_rooibos_bush/wild_rooibos_bush_diff_1k.jpg",
+    "bytes": 374003,
+    "sha256": "d963cdaf769bc39bb57295d518b37cd9456168cf5e3b82fd59f58c98d3faf596"
+  },
+  {
+    "asset": "grass_bermuda_01",
+    "file": "art/source/grass_bermuda_01/alpha.png",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_bermuda_01/grass_bermuda_01_alpha_1k.png",
+    "bytes": 59564,
+    "sha256": "e58b3052aad2f107cdd763e437f80ed8fb5a31bcc43b44023f7f767cb3d9888e"
+  },
+  {
+    "asset": "grass_bermuda_01",
+    "file": "art/source/grass_bermuda_01/grass_bermuda_01.bin",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_bermuda_01/grass_bermuda_01.bin",
+    "bytes": 32260,
+    "sha256": "b98be48b43afb9d57f6c722d918a49996635064b829b16dc14ef4a48c0f04dae"
+  },
+  {
+    "asset": "grass_bermuda_01",
+    "file": "art/source/grass_bermuda_01/grass_bermuda_01.gltf",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_bermuda_01/grass_bermuda_01_1k.gltf",
+    "bytes": 32912,
+    "sha256": "a1e5bb7fcf33721dc4844d7acacab80759fccec659f1ea643f8701afc542e207"
+  },
+  {
+    "asset": "grass_bermuda_01",
+    "file": "art/source/grass_bermuda_01/textures/grass_bermuda_01_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_diff_1k.jpg",
+    "bytes": 175425,
+    "sha256": "ef202eeb8f8fb3312446009acecc87e5679a7d612e4dee859d8a849e00af5fcb"
+  },
+  {
+    "asset": "aerial_rocks_04",
+    "file": "game/world/day/talus.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_04/aerial_rocks_04_diff_2k.jpg",
+    "bytes": 3001368,
+    "sha256": "774f50923f9c05c5011654bffc0f85240082c4b566393961c326ccbcb87e26c0"
+  },
+  {
+    "asset": "cliff_side",
+    "file": "game/world/day/beds.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_diff_2k.jpg",
+    "bytes": 3387348,
+    "sha256": "bc6f92d72eb6383ecc3a1094ed9f5b37efb36ccf83cf29699bb5990e6775afee"
+  }
+]

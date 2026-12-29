@@ -1,0 +1,63 @@
+{
+  "title": "3D motion analysis dataset of healthy young adult volunteers walking and running on overground and treadmill",
+  "authors": [
+    "Louis Riglet",
+    "Corentin Delphin",
+    "Lauranne Claquesin",
+    "Baptiste Orliac",
+    "Paul Ornetti",
+    "Davy Laroche",
+    "Mathieu Gueugnon"
+  ],
+  "doi": "10.6084/m9.figshare.25592865.v1",
+  "paper": "https://doi.org/10.1038/s41597-024-03420-y",
+  "api": "https://api.figshare.com/v2/articles/25592865/versions/1",
+  "license": {
+    "value": 2,
+    "name": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "archive": "Data_Run_Walk.zip",
+  "archive_bytes": 30376071035,
+  "download_url": "https://ndownloader.figshare.com/files/45621447",
+  "revision": 1,
+  "acquired": "2026-12-29",
+  "trials": [
+    {
+      "clip": "walk",
+      "cache_file": "AJ026_Session1_Treadmill_Walk_Treadmill_Walk_Comfortable.csv",
+      "member": "Data_Run_Walk/AJ026/Session1/Treadmill_Walk/Treadmill_Walk_Comfortable/Post_Process/Treadmill_Walk_Comfortable.csv",
+      "zip_offset": 358799292,
+      "compressed_size": 15540311,
+      "csv_sha256": "db42c43ec9b1a1c0e29097b327d74c72fb65b4eebc7fa106655bf3bc9e690769",
+      "excerpt_sha256": "b8f180e841b31174d172ce614f403aa394d2805a26b52f89bec6a5b108cab871"
+    },
+    {
+      "clip": "brisk",
+      "cache_file": "AJ026_Session1_Treadmill_Walk_Treadmill_Walk_Fast.csv",
+      "member": "Data_Run_Walk/AJ026/Session1/Treadmill_Walk/Treadmill_Walk_Fast/Post_Process/Treadmill_Walk_Fast.csv",
+      "zip_offset": 419919073,
+      "compressed_size": 15874739,
+      "csv_sha256": "56e359f38b78373fcd731eec14767948380f67b286e29dc0f195b54f38b3f0c8",
+      "excerpt_sha256": "53433f785e5c61c96df9c47b8ee5c81bc2a413bab91ddf428cfb8068555efe75"
+    },
+    {
+      "clip": "jog",
+      "cache_file": "AJ026_Session1_Treadmill_Run_Treadmill_Run_Comfortable.csv",
+      "member": "Data_Run_Walk/AJ026/Session1/Treadmill_Run/Treadmill_Run_Comfortable/Post_Process/Treadmill_Run_Comfortable.csv",
+      "zip_offset": 234540629,
+      "compressed_size": 15809116,
+      "csv_sha256": "49609c5b5de73d9d5e5c3babf1437ba6542928f9372e67df404520dc650d595f",
+      "excerpt_sha256": "b4af5930cb45fedc1e066bbb620a6a703dfdd2de851956869fa9745ed1866121"
+    },
+    {
+      "clip": "run",
+      "cache_file": "AJ026_Session1_Treadmill_Run_Treadmill_Run_Fast.csv",
+      "member": "Data_Run_Walk/AJ026/Session1/Treadmill_Run/Treadmill_Run_Fast/Post_Process/Treadmill_Run_Fast.csv",
+      "zip_offset": 297045213,
+      "compressed_size": 15719700,
+      "csv_sha256": "75640ad6e87f859f6794eaf2f9b3b6afd8a181c7e0f2d6cd1501491e4177032e",
+      "excerpt_sha256": "c1ec3b3a8673bd42011f42e716bfdc6cd820abd5cef1ede181af6529fab96149"
+    }
+  ]
+}

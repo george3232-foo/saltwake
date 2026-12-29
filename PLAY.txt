@@ -1,0 +1,74 @@
+SALTWAKE  /  THE VESPER CUT                                      Linux 0.6.0
+
+A survey crew is waiting for a break in the jamming. You have one crossing
+of the convoy to disable both relays and call in the rescue.
+
+LAUNCH
+  Extract the whole folder. From inside it, run ./Play.sh
+  Keep Saltwake.x86_64 and Saltwake.pck together. The launcher requests the
+  NVIDIA GPU on this laptop. Check the adapter at the bottom of the title
+  screen. F11 switches between the default 1280×720 window and fullscreen.
+  Linux x86_64 and a Vulkan graphics driver are required. Play is offline.
+
+FIRST RUN
+  1  Choose Begin approach. Follow the orange stakes to Split. Shift + W
+     takes you most of the way from the starting view. E starts the clock
+     within 3.5 m of Split. Take as long as you want before pressing it.
+
+  2  Hold the right mouse button to shoulder the rifle. The view follows
+     its eyepiece. Press F for a short turn toward the vehicle. Mouse look
+     takes over immediately. Use 1 to scan, 2 to track and 3 to inspect.
+     Follow the vehicle and place the reticle on a component. Look for the
+     paired pulse. The single steady bar belongs to the decoy.
+
+     Clean disable: one hit on the luminous square when the HUD says OPEN.
+     It opens for 3 seconds every 8 seconds. The two relays alternate.
+     Overload: hit the same orange side panel twice, about a second apart.
+     The blast can throw the truck off course. Smoke follows the wreck.
+     Either method works on either relay once it has deployed.
+
+  3  R1 is active at the start. The convoy stops in the west from 0:22 to
+     1:02 elapsed. R2 unfolds at 1:02. Leave the scope and sprint east to
+     Veil for a view past the rock. The east stop lasts from 1:46 to 2:26.
+     Crouch or break sight when the warning appears. Try F again from Veil.
+
+  4  Disable both before 3:06 elapsed. The HUD now counts down the time
+     remaining until 3:30. Follow the MAST marker to the striped radio,
+     stand within 2 m and hold E for two uninterrupted seconds. Releasing E
+     or leaving the circle cancels the hold. Wait for “Rescue confirmed”.
+
+CONTROLS
+  W A S D    Move                     Mouse       Look
+  Shift      Sprint                   C           Toggle crouch
+  Z          Go prone / stand         Move        Get up from prone
+  RMB        Hold scope               LMB         Fire once the scope settles
+  1 / 2 / 3  Scan / track / inspect   Wheel       Change zoom
+  F          Locate objective         R           Reload; tap again to cancel
+  E          Start / refill / send    Esc         Pause / back
+  F1         Field notes              F3          Frame rate and GPU
+  F11        Toggle fullscreen        Arrows      Menu selection; Enter confirms
+
+  You start with three rounds loaded and fifteen in reserve. Hold E for
+  three seconds at Split or Veil to replenish the reserve. R loads the
+  magazine and lowers the rifle. If still aiming, you return to the scope
+  after reloading. Restart swaps the convoy order.
+
+  Use Z on a clear patch to lie down. Z stands up; C goes to a crouch.
+  A fresh movement or sprint press gets you back on your feet. The view
+  opens to the full screen as the eye settles. Turn Full-screen scope off
+  in Settings if you prefer the circular sight.
+
+OPTIONS AND SUPPORT
+  Settings includes sensitivity, remapping, inverted Y, toggle scope,
+  steady scope, reduced motion and flash, stronger reticle, captions and
+  sound levels. Focus loss pauses play. Resume explicitly with Esc.
+  This game contains gunfire, explosions and bright flashes. In Settings,
+  Reduce motion & flash turns off motion blur, exposure changes and the
+  initial road flash. The fire and smoke remain visible.
+
+  Preferences and best time are saved under:
+    ${XDG_DATA_HOME:-~/.local/share}/godot/app_userdata/Saltwake/settings.cfg
+  If the executable bit was lost when unpacking on another computer, run:
+    chmod +x Play.sh Saltwake.x86_64
+  For an audio device issue, try ./Play.sh --audio-driver Dummy
+  For credits, use F1 → Credits or read credits.txt.
